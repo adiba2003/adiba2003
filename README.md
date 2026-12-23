@@ -43,7 +43,7 @@ Hi, I'm **Syeda Adiba Noshin**, a final-year **B.Sc. in Computer Science & Engin
 - 🧠 Exploring **Machine Learning & Graph Neural Networks (GNN)** — author of an **IEEE CSDE 2026** accepted paper
 - 🧩 Active **competitive programmer** competing in ICPC Asia Dhaka Regional & inter-university contests
 - 🚀 Local Team Member at **NASA International Space Apps Challenge Bangladesh 2024**
-- 🌐 Check out my work at **[portfolio-adiba5.vercel.app]([https://portfolio-adiba5.vercel.app](https://portfolio-teal-eight-19.vercel.app)/)**
+- 🌐 Check out my work at **[portfolio-adiba5.vercel.app](https://portfolio-adiba5.vercel.app/)**
 
 ---
 
