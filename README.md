@@ -73,8 +73,8 @@ Hi, I'm **Syeda Adiba Noshin**, a final-year **B.Sc. in Computer Science & Engin
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4 align="left">🌱 <a href="https://github.com/adiba2003/AgriXpert">AgriXpert</a></h4>
-      <p><b>Smart Farming Assistant</b> — Full-stack mobile app featuring a Bengali chatbot, weather updates, crop price prediction, soil guidance, and a marketplace.</p>
+      <h4 align="left">🌱 <a href="https://github.com/adiba2003/AgriXpert">AgriXpert</a> · <a href="https://agrixpert-frontend.vercel.app/">Live Demo</a></h4>
+      <p><b>Smart Farming Assistant</b> — Full-stack Bengali-first mobile & web app with AI chatbot, live weather alerts, crop calendar, and a direct farmer-to-buyer marketplace.</p>
       <p><code>React Native (Expo)</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code></p>
     </td>
     <td width="50%" valign="top">
