@@ -1,12 +1,12 @@
 <!-- Header Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07090e,50:6d28d9,100:0891b2&height=200&section=header&text=Syeda%20Adiba%20Noshin&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%E2%80%A2%20Full-Stack%20Development%20%E2%80%A2%20Competitive%20Programming%20%E2%80%A2%20AI%2FML&descAlignY=62&descSize=16&animation=fadeIn" alt="Syeda Adiba Noshin Banner" />
+ <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07090e,50:6d28d9,100:0891b2&height=200&section=header&text=Syeda%20Adiba%20Noshin&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Development%20%E2%80%A2%20Competitive%20Programming%20%E2%80%A2%20AI%2FML&descAlignY=62&descSize=16&animation=fadeIn" alt="Syeda Adiba Noshin Banner" />
 </div>
 
 <!-- Typing Subtitle -->
 <div align="center">
   <a href="https://portfolio-teal-eight-19.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=700&lines=Final-Year+CSE+Student+%40+BUBT+(CGPA+3.81);ICPC+Asia+Dhaka+Regional+'25+%E2%80%94+1st+Runner-Up+(Female);IEEE+CSDE+2026+Accepted+Author+(ML+%26+GNN);Full-Stack+Web+%26+Mobile+Developer" alt="Typing SVG" />
+     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=700&lines=Final-Year+CSE+Student+%40+BUBT;ICPC+Asia+Dhaka+Regional+'25+%E2%80%94+1st+Runner-Up+(Female);IEEE+CSDE+2026+Accepted+Author+(ML+%26+GNN);Full-Stack+Web+%26+Mobile+Developer" alt="Typing SVG" />
   </a>
 </div>
 
