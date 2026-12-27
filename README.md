@@ -1,12 +1,12 @@
 <!-- Header Banner -->
 <div align="center">
- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07090e,50:6d28d9,100:0891b2&height=200&section=header&text=Syeda%20Adiba%20Noshin&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Development%20%E2%80%A2%20Competitive%20Programming%20%E2%80%A2%20AI%2FML&descAlignY=62&descSize=16&animation=fadeIn" alt="Syeda Adiba Noshin Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07090e,50:6d28d9,100:0891b2&height=200&section=header&text=Syeda%20Adiba%20Noshin&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Development%20%E2%80%A2%20Competitive%20Programming%20%E2%80%A2%20AI%2FML&descAlignY=62&descSize=16&animation=fadeIn" alt="Syeda Adiba Noshin Banner" />
 </div>
 
 <!-- Typing Subtitle -->
 <div align="center">
-  <a href="https://portfolio-teal-eight-19.vercel.app/">
-     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=700&lines=Final-Year+CSE+Student+%40+BUBT;ICPC+Asia+Dhaka+Regional+'25+%E2%80%94+1st+Runner-Up+(Female);IEEE+CSDE+2026+Accepted+Author+(ML+%26+GNN);Full-Stack+Web+%26+Mobile+Developer" alt="Typing SVG" />
+  <a href="https://syeda-adiba-noshin-portfolio.onrender.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=700&lines=Final-Year+CSE+Student+%40+BUBT;ICPC+Asia+Dhaka+Regional+'25+%E2%80%94+1st+Runner-Up+(Female);IEEE+CSDE+2026+Accepted+Author+(ML+%26+GNN);Full-Stack+Web+%26+Mobile+Developer" alt="Typing SVG" />
   </a>
 </div>
 
@@ -14,8 +14,8 @@
 
 <!-- Social & Profile Badges -->
 <div align="center">
-  <a href="https://portfolio-teal-eight-19.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-07090e?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Portfolio" />
+  <a href="https://syeda-adiba-noshin-portfolio.onrender.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-07090e?style=for-the-badge&logo=render&logoColor=22d3ee" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/syeda-adiba-noshin-a0b6793a5/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -37,13 +37,13 @@
 
 ### 👋 About Me
 
-Hi, I'm **Syeda Adiba Noshin**, a final-year **B.Sc. in Computer Science & Engineering** student at **Bangladesh University of Business and Technology (BUBT)**, Dhaka .
+Hi, I'm **Syeda Adiba Noshin**, a final-year **B.Sc. in Computer Science & Engineering** student at **Bangladesh University of Business and Technology (BUBT)**, Dhaka.
 
 - 💻 Building **full-stack web and mobile applications** with React, React Native (Expo), Node.js, Express.js, and MongoDB
 - 🧠 Exploring **Machine Learning & Graph Neural Networks (GNN)** — author of an **IEEE CSDE 2026** accepted paper
 - 🧩 Active **competitive programmer** competing in ICPC Asia Dhaka Regional & inter-university contests
 - 🚀 Local Team Member at **NASA International Space Apps Challenge Bangladesh 2024**
-- 🌐 Check out my work at **[portfolio-teal-eight-19.vercel.app](https://portfolio-teal-eight-19.vercel.app/)**
+- 🌐 Check out my work at **[syeda-adiba-noshin-portfolio.onrender.com](https://syeda-adiba-noshin-portfolio.onrender.com)**
 
 ---
 
@@ -65,37 +65,6 @@ Hi, I'm **Syeda Adiba Noshin**, a final-year **B.Sc. in Computer Science & Engin
 | **BIUPC 2024 Online Preliminary (Senior)** | **66th** place | — |
 | **CodeChef** | Max Rating **1443** (2★) | [`adiba_noshin`](https://www.codechef.com/users/adiba_noshin) |
 | **Codeforces** | Max Rating **1076** | [`Adiba123`](https://codeforces.com/profile/Adiba123) |
-
----
-
-### 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="left">🌱 <a href="https://github.com/adiba2003/AgriXpert">AgriXpert</a> · <a href="https://agrixpert-frontend.vercel.app/">Live Demo</a></h4>
-      <p><b>Smart Farming Assistant</b> — Full-stack Bengali-first mobile & web app with AI chatbot, live weather alerts, crop calendar, and a direct farmer-to-buyer marketplace.</p>
-      <p><code>React Native (Expo)</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="left">🌐 <a href="https://github.com/adiba2003/portfolio">Developer Portfolio</a></h4>
-      <p>Personal developer portfolio with a modern dark violet/cyan glassmorphism UI, showcasing projects, CP achievements, and research. Live on Vercel.</p>
-      <p><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Vercel</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="left">🎓 CSE Networking Portal</h4>
-      <p>Academic campus portal for students and alumni with authentication, project showcase, connections, real-time messaging, forums, notifications, and admin tools.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Socket.IO</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="left">🐦 <a href="https://github.com/adiba2003/TwitterClone">TwitterClone</a></h4>
-      <p>Social media application built with C#, exploring core backend/UI workflows and object-oriented software design.</p>
-      <p><code>C#</code></p>
-    </td>
-  </tr>
-</table>
 
 ---
 
